@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Snowball Studios — Spaces</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- m cxx -->
+  <link rel="stylesheet" href="stylesforsnowball.css">
+
+  <!-- Google font  -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom py-3">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <!--logo -->
+        <img src="snowball logo official.png" alt="Snowball Studios" height="44">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+        <ul class="navbar-nav gap-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="films.html">Films</a></li>
+          <li class="nav-item"><a class="nav-link" href="art.html">Art</a></li>
+          <li class="nav-item"><a class="nav-link active" href="spaces.html">Spaces</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero-compact position-relative">
+    <img src="https://via.placeholder.com/1600x500?text=Spaces+Hero" class="w-100" alt="Spaces hero">
+    <div class="hero-overlay container position-absolute top-50 start-0 translate-middle-y">
+      <h1 class="display-4 text-white">Spaces</h1>
+      <p class="lead text-white-50">
+Snowball Studios, with its three modern and advanced spaces is the go-to place for large-scale ad and film shoots, events, art exhibitions, brand launches, parties and any fancy idea that needs a location.
+</p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+
+    <!-- Studio 3, 4, 5 -->
+    <section class="row g-4 mb-5">
+      <div class="col-md-4">
+        <article class="card h-100 space-card" data-space="studio3">
+          <img src="spaces.png" class="card-img-top" alt="Studio 3">
+          <div class="card-body bg-light">
+            <h4 class="card-title mb-1">Studio 3</h4>
+            <p class="text-muted mb-2">Small production & rehearsal space</p>
+            <div class="d-flex justify-content-between text-muted small">
+              <div><strong>2,200</strong> sq ft</div>
+              <div><strong>35</strong> people</div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-4">
+        <article class="card h-100 space-card active" data-space="studio4">
+          <img src="spaces 1.jpg" class="card-img-top" alt="Studio 4">
+          <div class="card-body bg-light">
+            <h4 class="card-title mb-1">Studio 4</h4>
+            <p class="text-muted mb-2">Mid-size shooting stage and gallery</p>
+            <div class="d-flex justify-content-between text-muted small">
+              <div><strong>5,800</strong> sq ft</div>
+              <div><strong>120</strong> people</div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-4">
+        <article class="card h-100 space-card" data-space="studio5">
+          <img src="7ad7edb9-af9e-4187-844d-60501840a4de-2.webp" class="card-img-top" alt="Studio 5">
+          <div class="card-body bg-light">
+            <h4 class="card-title mb-1">Studio 5</h4>
+            <p class="text-muted mb-2">Large event venue & cinema-stage</p>
+            <div class="d-flex justify-content-between text-muted small">
+              <div><strong>12,000</strong> sq ft</div>
+              <div><strong>600</strong> people</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Selected space detail (carousel + details) -->
+    <section id="spaceDetail" class="row align-items-start mb-5">
+      <div class="col-lg-6">
+        <!-- Bootstrap carousel -->
+        <div id="spaceCarousel" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="WhatsApp Image 2025-12-11 at 7.31.57 PM.jpeg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+              <img src="WhatsApp Image 2025-12-11 at 7.32.01 PM.jpeg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+              <img src="WhatsApp Image 2025-12-11 at 7.32.00 PM.jpeg" class="d-block w-100" alt="...">
+            </div>
+          </div>
+
+          <button class="carousel-control-prev" type="button" data-bs-target="#spaceCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#spaceCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+
+          <div class="carousel-indicators mt-3">
+            <button type="button" data-bs-target="#spaceCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#spaceCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#spaceCarousel" data-bs-slide-to="2"></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <h2 id="spaceTitle">Studio 4</h2>
+        <p class="lead text-muted" id="spaceDesc">State-of-the-art production studio with professional-grade equipment and flexible space for film, photo, and commercial shoots.</p>
+
+        <div class="row mb-4 text-muted">
+          <div class="col-6">
+            <div class="small">Size</div>
+            <div class="h4 fw-semibold" id="spaceSize">5,800 sq ft</div>
+          </div>
+          <div class="col-6">
+            <div class="small">Capacity</div>
+            <div class="h4 fw-semibold" id="spaceCapacity">120 people</div>
+          </div>
+        </div>
+
+        <div class="row g-3 mb-4">
+          <div class="col-6">
+            <div class="small">Hourly Rate</div>
+            <div class="h5 fw-semibold">$300/hr</div>
+          </div>
+          <div class="col-6">
+            <div class="small">Day Rate</div>
+            <div class="h5 fw-semibold">$2,000/day</div>
+          </div>
+        </div>
+
+        <hr>
+
+        <h4>Equipment & Amenities</h4>
+        <ul class="list-unstyled text-muted" id="spaceEquipment">
+          <li>• White cyc wall (40' x 30')</li>
+          <li>• Professional grip & electric package</li>
+          <li>• Green screen / client lounge</li>
+          <li>• 4K cinema cameras available</li>
+        </ul>
+
+        <div class="mt-4">
+          <a href="#" class="btn btn-dark me-3">Book Now</a>
+          <a href="contact.html" class="btn btn-outline-dark">Schedule Tour</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Floor plan -->
+    <section class="mb-5">
+      <h3>Floor Plan</h3>
+      <div class="placeholder-floor p-5 text-center text-muted">
+        <img src="https://via.placeholder.com/900x400?text=Floor+plan+placeholder" alt="floor plan" class="img-fluid">
+        <p class="mt-3 small">Full floor plan available on request</p>
+      </div>
+    </section>
+
+    <!-- Booking -->
+    <section class="text-center py-5 mb-5">
+      <h2>Ready to Book?</h2>
+      <p class="text-muted mb-4">Contact us to check availability, schedule a tour, or discuss custom packages for your project.</p>
+      <a href="contact.html" class="btn btn-dark btn-lg">Get Started</a>
+    </section>
+
+  </main>
+
+  <!-- CONTACT FOOTER-->
+  <footer class="py-5 bg-white border-top">
+    <div class="container text-center text-muted small">
+      © Snowball Studios 2025
+    </div>
+  </footer>
+
+  <!-- Bootstrap bundle-->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- mmy js -->
+  <script src="scriptforsnowball.js"></script>
+</body>
+</html>

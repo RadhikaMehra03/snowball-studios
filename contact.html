@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Snowball Studios — Contact</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- my css-->
+  <link rel="stylesheet" href="stylesforsnowball.css">
+
+  
+  <style>
+    /* hero for contsct */
+    .contact-hero {
+      background: url('images/contact-hero.jpg') center/cover no-repeat;
+      min-height: 260px;
+      display:flex;
+      align-items:center;
+      color:#fff;
+    }
+    .contact-hero .container { padding: 48px 0; }
+    .contact-card { background:#fff; border:1px solid #e9e9e9; padding:28px; }
+    .contact-form .form-control { border-radius: 0; }
+    .contact-form .btn-primary { background:#000; border-color:#000; border-radius:0; padding:12px 20px; }
+    .contact-info h5 { font-weight:700; letter-spacing:0.03em; }
+    .social-icons a { display:inline-block; width:40px; height:40px; line-height:40px; text-align:center; border-radius:50%; background:#000; color:#fff; margin-right:10px; }
+    .ig-grid { gap: 18px; }
+    .ig-placeholder { background:#f2f2f2; min-height:200px; display:flex;align-items:center;justify-content:center; color:#777; border:1px solid #eee; }
+    @media (max-width:767px) {
+      .contact-hero { min-height:180px; padding: 40px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <!--logo-->
+        <img src="snowball logo official.png" alt="Snowball Studios" height="40">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+        <ul class="navbar-nav gap-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="films.html">Films</a></li>
+          <li class="nav-item"><a class="nav-link active" href="art.html">Art</a></li>
+          <li class="nav-item"><a class="nav-link" href="spaces.html">Spaces</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="contact-hero">
+    <div class="container">
+      <h1 class="display-4">Get in touch</h1>
+      <p class="lead">At Snowball, you will find a space that lends itself and transforms effortlessly. An open plan layout, ample of natural light, an outdoor terrace, high ceilings and a loft – Snowball is an ideal place for not only art, culinary and brand events but is also suited for intimate celebrations.
+</p>
+    </div>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+
+      <div class="row gy-4">
+        <!-- LEFT: ADDRESS & TEAM CONTACTS -->
+        <div class="col-lg-6">
+          <div class="contact-card">
+            <p class="mb-1">Drop by to say Hi! And visit our incredible ‘Studio 3, 4 & 5’ space!</p>
+
+            <h5 class="mt-4">Office Address</h5>
+            <p class="text-muted">Snowball Studios, opposite Infinity BMW Service Centre compound, Mohatta Bhavan, off E. Moses Road, Worli – Mumbai 400018.</p>
+
+            <h5 class="mt-4">Contact</h5>
+            <p class="text-muted">For project inquiries — please contact our team:</p>
+
+            <!-- snowball offical contact page -->
+            <div class="contact-info">
+              <p><strong>Shams Lalji</strong><br><small>Executive Producer & Business Head</small><br>Mobile: +91 98200 29545<br>Email: shams@snowballstudios.com</p>
+
+              <p><strong>Jaywant Tanawade</strong><br><small>Studio 4 & 5 bookings</small><br>Mobile: +91 9930 142042<br>Email: booking@snowballstudios.com</p>
+
+              <p><strong>Nilesh Nangre</strong><br><small>Office Support</small><br>Mobile: +91 8484 812807<br>Email: snowballstudios@gmail.com</p>
+
+              <p><strong>Uday Tiwari</strong><br><small>Director (UK)</small><br>Mobile: +44 7841 578280<br>Email: Uday@snowballstudios.com</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CONTACT FORM -->
+        <div class="col-lg-6">
+          <div class="contact-card contact-form">
+            <h4 class="mb-3">Alternatively, send an inquiry</h4>
+
+            <form id="contactForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label small">Name</label>
+                  <input type="text" class="form-control" id="name" placeholder="Your name" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label small">Email</label>
+                  <input type="email" class="form-control" id="email" placeholder="your@email.com" required>
+                </div>
+                <div class="col-12">
+                  <label class="form-label small">Subject</label>
+                  <input type="text" class="form-control" id="subject" placeholder="Subject">
+                </div>
+                <div class="col-12">
+                  <label class="form-label small">Message</label>
+                  <textarea class="form-control" id="message" rows="6" placeholder="Tell us about your project..." required></textarea>
+                </div>
+                <div class="col-12">
+                  <button class="btn btn-primary w-100" type="submit">Send Message</button>
+                </div>
+                <div class="col-12">
+                  <div id="contactNotice" class="small text-success" style="display:none;">Thanks — message received (demo).</div>
+                </div>
+              </div>
+            </form>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- SOCIALS-->
+      <div class="row mt-4">
+        <div class="col-12 text-center social-icons">
+          <!-- links-->
+          <a href="https://vimeo.com/" target="_blank" title="Vimeo"><i class="bi bi-vimeo"></i></a>
+          <a href="https://instagram.com/" target="_blank" title="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://facebook.com/" target="_blank" title="Facebook"><i class="bi bi-facebook"></i></a>
+        </div>
+      </div>
+
+      <!-- INSTAGRAM EMBEDS -->
+      <section class="row mt-5">
+        <div class="col-12">
+          <h3 class="mb-4">Featured Instagram</h3>
+        </div>
+
+        <!-- 3 placeholders — replace data-instgrm-permalink with actual post URL -->
+        <div class="col-md-4">
+          <div class="ig-placeholder">
+            <!-- Instagram embed using blockquote (replace permalink) -->
+            <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/POST_ID_1/" style="width:100%;"></blockquote>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="ig-placeholder">
+            <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/POST_ID_2/" style="width:100%;"></blockquote>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="ig-placeholder">
+            <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/POST_ID_3/" style="width:100%;"></blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- msp -->
+      <section class="row mt-5">
+        <div class="col-12">
+          <h3 class="mb-4">Find us</h3>
+          <!-- find google link-->
+          <div style="width:100%; height:320px; border:1px solid #e9e9e9; overflow:hidden;">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.#######" 
+              width="100%" height="320" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="py-4 bg-white border-top">
+    <div class="container text-center small text-muted">
+      © Snowball Studios 2025
+    </div>
+  </footer>
+
+  <!-- Bootstrap bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Instagram embed script-->
+  <script async defer src="//www.instagram.com/embed.js"></script>
+
+  <!-- my js -->
+  <script src="scriptforsnowball.js"></script>
+
+</body>
+</html>

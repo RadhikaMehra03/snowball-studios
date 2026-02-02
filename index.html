@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Snowball Studios</title>
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bts CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- my CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom py-3">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <!--logo-->
+      <img src="snowball logo official.png" alt="Logo" height="48">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+      <ul class="navbar-nav gap-3">
+        <li class="nav-item"><a class="nav-link fw-semibold" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" href="films.html">Films</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" href="art.html">Art</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" href="spaces.html">Spaces</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO (image motion graphic paresh maity) -->
+<!-- HERO -->
+<!--<section class="hero-image-section">
+  <video class="hero-video" autoplay muted loop playsinline poster="images/hero-poster.jpg">
+    <!-- make sure the path here is correct -->
+    <source src="moksha-paresh-video-1.mp4" type="video/mp4">
+    <!-- fallback image/text 
+    <img src="images/hero-poster.jpg" alt="Hero image">
+  </video>
+
+  <div class="hero-overlay container">
+    <h1 class="hero-title display-1">Creating Stories<br>That Move</h1>
+    <p class="hero-sub lead">
+      Snowball Studios is a premier 360° production studio and creative space in India, providing exceptional locations for large-scale ad and film shoots, events, art exhibitions, brand launches, parties, and any creative concept. Our comprehensive approach merges live action, animation, technology, and everything in between, allowing us to collaborate with outstanding professionals to produce exceptional films and unforgettable events.
+    </p>
+
+    <div class="mt-4 hero-ctas">
+      <a href="films.html" class="btn btn-light btn-lg me-3">View Films</a>
+      <a href="art.html" class="btn btn-outline-light btn-lg me-3">Explore Art</a>
+      <a href="spaces.html" class="btn btn-outline-light btn-lg">Book Space</a>
+    </div>
+  </div>
+</section> didn't work -->
+
+<section class="hero-image-section">
+  <div class="hero-overlay container">
+    <h1 class="hero-title display-1">
+      Creating Stories<br>That Move
+    </h1>
+
+    <p class="hero-sub lead">
+      Snowball Studios is a premier 360° production studio and creative space in India, providing exceptional locations for large-scale ad and film shoots, events, art exhibitions, brand launches, parties, and any creative concept.
+    </p>
+
+    <div class="hero-ctas">
+      <a href="films.html" class="btn btn-light btn-lg">View Films</a>
+      <a href="art.html" class="btn btn-outline-light btn-lg">Explore Art</a>
+      <a href="spaces.html" class="btn btn-outline-light btn-lg">Book Space</a>
+    </div>
+  </div>
+</section>
+
+<main>
+
+  <!-- WHAT WE DO -->
+  <section class="py-5">
+    <div class="container text-center">
+      <h2 class="section-title">What We Do</h2>
+
+      <div class="row mt-5 gx-5">
+        <div class="col-md-4">
+          <img src="Screenshot-2024-12-29-at-12.45.00 PM-2048x1123.png" class="img-fluid rounded-1" alt="Films">
+          <h3 class="h4 mt-3">Films</h3>
+          <p class="text-muted">From feature films to commercials, we craft compelling visual narratives.</p>
+          <a href="films.html" class="link-arrow">View Work →</a>
+        </div>
+
+        <div class="col-md-4">
+          <img src="untitled_design_7.jpg" class="img-fluid rounded-1" alt="Art">
+          <h3 class="h4 mt-3">Art</h3>
+          <p class="text-muted">A gallery showcasing emerging and established contemporary artists.</p>
+          <a href="art.html" class="link-arrow">Explore Gallery →</a>
+        </div>
+
+        <div class="col-md-4">
+          <img src="WhatsApp Image 2025-12-11 at 7.31.58 PM.jpeg" class="img-fluid rounded-1" alt="Spaces">
+          <h3 class="h4 mt-3">Spaces</h3>
+          <p class="text-muted">State-of-the-art production facilities & event venues for rent.</p>
+          <a href="spaces.html" class="link-arrow">Book Now →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILMS SECTION -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="section-title mb-0">Featured Films</h2>
+        <a href="films.html" class="link-arrow">View All →</a>
+      </div>
+
+      <div class="row g-4">
+
+        <!-- 16:9 vimeo placeholer fr every film -->
+        <div class="col-md-4">
+    <div class="ratio ratio-16x9">
+        <iframe 
+            src="https://player.vimeo.com/video/1131217493" 
+            frameborder="0" 
+            allow="autoplay; fullscreen; picture-in-picture" 
+            allowfullscreen>
+        </iframe>
+    </div>
+    <p class="mt-2 text-muted small">Advertisement</p>
+    <h5>PANTALOONS X SAMANTHA PRABHU</h5>
+</div>
+
+
+        <div class="col-md-4">
+    <div class="ratio ratio-16x9">
+        <iframe 
+            src="https://player.vimeo.com/video/1109578414" 
+            frameborder="0" 
+            allow="autoplay; fullscreen; picture-in-picture" 
+            allowfullscreen>
+        </iframe>
+    </div>
+    <p class="mt-2 text-muted small">Advertisement</p>
+    <h5>LIMELIGHT DIAMONDS X SHILPA SHETTY</h5>
+</div>
+<!--original text
+        <div class="col-md-4">
+          <div class="ratio ratio-16x9">
+            <iframe src="https://player.vimeo.com/video/000000000" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <p class="mt-2 text-muted small">Advertisment</p>
+          <h5>CRIMSON CLUB X VARUN DHAWAN</h5>
+        </div> -->
+<div class="col-md-4">
+    <div class="ratio ratio-16x9">
+        <iframe 
+            src="https://player.vimeo.com/video/1131227865" 
+            frameborder="0" 
+            allow="autoplay; fullscreen; picture-in-picture" 
+            allowfullscreen>
+        </iframe>
+    </div>
+    <p class="mt-2 text-muted small">Advertisement</p>
+    <h5>CRIMSON CLUB X VARUN DHAWAN</h5>
+</div>
+     </div>
+    </div>
+  </section>
+
+  <!-- ART -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="section-title">Featured Artists</h2>
+
+      <div class="row mt-4 g-5">
+        <div class="col-md-4">
+          <img src="Paresh_Maity_3.jpg" class="img-fluid" alt="Artist">
+          <h5 class="mt-3">Paresh Maity</h5>
+          <p class="text-muted small">One of India’s most celebrated contemporary artists, known for his bold color fields and atmospheric landscapes that capture the soul of place.</p>
+          <a class="link-arrow">Press →</a> &nbsp; | &nbsp; <a class="link-arrow">Inquire →</a>
+        </div>
+
+        <div class="col-md-4">
+          <img src="simafra.jpg" class="img-fluid" alt="Artist">
+          <h5 class="mt-3">Simafra</h5>
+          <p class="text-muted small">An internationally exhibited painter recognized for his textured, instinctive works that explore movement, ritual, and raw natural energy.</p>
+          <a class="link-arrow">Press →</a> &nbsp; | &nbsp; <a class="link-arrow">Inquire →</a>
+        </div>
+
+        <div class="col-md-4">
+          <img src="kazuko shiihashi.png" class="img-fluid" alt="Artist">
+          <h5 class="mt-3">Kazuko Shiihashi</h5>
+          <p class="text-muted small">A Japanese contemporary artist acclaimed for her serene minimalist compositions that merge light, stillness, and organic form.</p>
+          <a class="link-arrow">Press →</a> &nbsp; | &nbsp; <a class="link-arrow">Inquire →</a>
+        </div>
+      </div>
+
+      <!-- Artworks -->
+      <h3 class="mt-5">Artworks</h3>
+      <div class="row mt-3 g-4">
+        <div class="col-6 col-md-3">
+          <img src="Paresh20String20Life,20&20on2078020x20(84''20180'')202022.webp" class="img-fluid" alt="Artwork">
+          <h6 class="mt-2">Monsoon Reflections</h6>
+          <small class="text-muted">Paresh Maity</small>
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="download.webp" class="img-fluid" alt="Artwork">
+          <h6 class="mt-2">City of Quiet Evenings</h6>
+          <small class="text-muted">Paresh Maity</small>
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="simafra.webp" class="img-fluid" alt="Artwork">
+          <h6 class="mt-2">Alchemy</h6>
+          <small class="text-muted">SImafra</small>
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="untitled2-90-x-120cm-copy.webp" class="img-fluid" alt="Artwork">
+          <h6 class="mt-2">Pale Bloom</h6>
+          <small class="text-muted">Kazuko Shiihashi</small>
+        </div>
+      </div>
+
+      <div class="mt-4">
+        <a href="art.html" class="link-arrow">View All Artworks →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPACES -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title">Spaces</h2>
+
+      <div class="row mt-4 g-4">
+        <div class="col-md-4">
+          <img src="spaces.png" class="img-fluid" alt="Studio">
+          <h4 class="mt-3">Production Studio</h4>
+          <p class="text-muted small">3,500 sq ft — Full production amenities.</p>
+        </div>
+        <div class="col-md-4">
+          <img src="spaces 1.jpg" class="img-fluid" alt="Gallery">
+          <h4 class="mt-3">Gallery Space</h4>
+          <p class="text-muted small">2,800 sq ft — Exhibition ready.</p>
+        </div>
+        <div class="col-md-4">
+          <img src="7ad7edb9-af9e-4187-844d-60501840a4de-2.webp" class="img-fluid" alt="Event">
+          <h4 class="mt-3">Event Venue</h4>
+          <p class="text-muted small">4,200 sq ft — Flexible layout for launches and screenings.</p>
+        </div>
+      </div>
+
+      <div class="text-center mt-5">
+        <a href="contact.html#booking" class="btn btn-dark btn-lg">Book a Space →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTS -->
+  <section class="py-5 text-center">
+    <div class="container">
+      <h2 class="section-title">Clients</h2>
+      <div class="row mt-4 g-4 text-muted fw-semibold justify-content-center">
+        <div class="col-4 col-md-2">DIOR</div>
+        <div class="col-4 col-md-2">APPLE</div>
+        <div class="col-4 col-md-2">SPOTIFY</div>
+        <div class="col-4 col-md-2">HERMES</div>
+        <div class="col-4 col-md-2">MALABAR DIAMONDS</div>
+        <div class="col-4 col-md-2">NYKAA</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS AND PRESS -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="row g-5">
+
+        <div class="col-md-8">
+          <h2 class="section-title">Latest News</h2>
+          <div class="row mt-4 g-4">
+            <div class="col-md-4">
+              <div class="p-3 bg-white rounded-1">
+                <small class="text-muted">Jan 10, 2025</small>
+                <h6 class="mt-2">Snowball Studios is where art speaks to the soul of Mumbai</h6>
+                <a class="link-arrow">Read More →</a>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="p-3 bg-white rounded-1">
+                <small class="text-muted">Nov 29, 2024</small>
+                <h6 class="mt-2">New Exhibition - Reflections – BHUPAL RAMNATHKAR</h6>
+                <a class="link-arrow">Read More →</a>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="p-3 bg-white rounded-1">
+                <small class="text-muted">Sep 13, 2024</small>
+                <h6 class="mt-2">Snowball Studios plays host to Mūḷ Māthī from the roots</h6>
+                <a class="link-arrow">Read More →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <h2 class="section-title">Press</h2>
+          <ul class="list-unstyled mt-3">
+            <li class="py-3 border-bottom">
+              <small class="text-muted">Vogue</small>
+              <div>The Studios Redefining Creative Production <a class="link-external">↗</a></div>
+            </li>
+            <li class="py-3 border-bottom">
+              <small class="text-muted">Artforum</small>
+              <div>Emerging Galleries to Watch <a class="link-external">↗</a></div>
+            </li>
+            <li class="py-3">
+              <small class="text-muted">Variety</small>
+              <div>Dior tapestries in Mumbai exhibition <a class="link-external">↗</a></div>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION (bottom) -->
+  <section class="py-5 bg-dark text-white">
+    <div class="container">
+      <h2 class="section-title text-white">Get in Touch</h2>
+
+      <div class="row g-5 mt-4">
+        <div class="col-md-7">
+          <form id="contactForm" action="#" method="post" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <input type="text" name="name" class="form-control bg-dark text-white border-secondary" placeholder="Your Name" required>
+              </div>
+              <div class="col-md-6">
+                <input type="email" name="email" class="form-control bg-dark text-white border-secondary" placeholder="your@email.com" required>
+              </div>
+              <div class="col-12">
+                <input type="text" name="subject" class="form-control bg-dark text-white border-secondary" placeholder="Subject">
+              </div>
+              <div class="col-12">
+                <textarea name="message" rows="5" class="form-control bg-dark text-white border-secondary" placeholder="Message"></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-light px-4">Send Message</button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <div class="col-md-5">
+          <h5>Visit Us</h5>
+          <p class="text-muted">Snowball Studios,Mohatta Bhavan, off E. Moses Road, Worli Mumbai 400018.</p>
+          <p class="text-muted">shifa@snowballstudios.com<br>+91 7400099111</p>
+
+          <div class="mt-3 placeholder-box">Map Placeholder</div>
+
+          <h6 class="mt-4">Hours</h6>
+          <p class="text-muted">Mon–Fri • 9:00 AM – 7:00 PM</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- my js -->
+<script src="js/script.js"></script>
+
+</body>
+</html>

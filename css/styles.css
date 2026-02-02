@@ -1,0 +1,260 @@
+:root{
+  --font-head: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --muted: #6c757d;
+  --accent: #111;
+}
+
+/* =========================
+   BASE
+========================= */
+* { box-sizing: border-box; }
+
+html,body{
+  height:100%;
+  margin:0;
+  font-family:var(--font-body);
+  color:#111;
+  background:#fff;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+img{ 
+  max-width:100%; 
+  display:block; 
+}
+
+/* =========================
+   NAV
+========================= */
+.navbar-brand img{ display:block; }
+.nav-link{ color:#222 !important; font-weight:500; letter-spacing:.04em; }
+.navbar{ z-index:50; }
+
+/* =========================
+   HOME HERO (VIDEO / IMAGE)
+   ⚠️ HOME PAGE ONLY
+========================= */
+.hero-image-section{
+  position:relative;
+  min-height:75vh;
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  background-image: url("snowball hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-image-section::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.45);
+  z-index:1;
+}
+
+.hero-overlay{
+  position:relative;
+  max-width:1100px;
+  padding-left:7.5%;
+  padding-right:2rem;
+  padding-top:4rem;
+  padding-bottom:4rem;
+  z-index:2;
+  color:#fff;
+}
+
+.hero-title{
+  font-family:var(--font-head);
+  font-weight:600;
+  line-height:0.95;
+  margin:0 0 .4rem 0;
+  font-size:clamp(36px,6vw,72px);
+}
+
+.hero-sub{
+  max-width:760px;
+  color:rgba(255,255,255,0.92);
+  margin-top:.6rem;
+}
+
+.hero-ctas{
+  display:flex;
+  gap:1rem;
+  margin-top:1.5rem;
+}
+
+.hero-ctas .btn{
+  position:relative;
+  z-index:10;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.btn-outline-light{
+  color:#fff;
+  border-color:rgba(255,255,255,0.7);
+}
+.btn-outline-light:hover{
+  background:rgba(255,255,255,0.06);
+}
+
+/* =========================
+   SECTIONS
+========================= */
+.section-title{
+  font-family:var(--font-head);
+  font-size:clamp(28px,3.2vw,40px);
+  margin:0 0 1rem 0;
+}
+
+/* =========================
+   SPACES PAGE (SAFE)
+========================= */
+section.bg-light .col-md-4 > img,
+section.bg-light .row > .col-md-4 img{
+  width:100%;
+  height:260px;
+  object-fit:cover;
+}
+
+/* =========================
+   FILMS
+========================= */
+.ratio iframe{ border:0; }
+
+/* =========================
+   LINKS
+========================= */
+.link-arrow,
+.link-external{
+  text-decoration:none;
+  color:var(--accent);
+  font-weight:600;
+}
+
+/* =========================
+   NEWS / CLIENTS
+========================= */
+.news-card{
+  background:#fff;
+  border-radius:3px;
+}
+
+.client-logos div{
+  opacity:.35;
+  font-weight:700;
+}
+
+/* =========================
+   CONTACT
+========================= */
+.placeholder-box{
+  height:200px;
+  background:#e9ecef;
+  color:#6c757d;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.bg-dark .form-control,
+.form-control.bg-dark{
+  background:rgba(255,255,255,0.02);
+  border:1px solid rgba(255,255,255,0.06);
+  color:#fff;
+}
+
+/* =========================
+   ART PAGE — ISOLATED & FIXED
+========================= */
+
+/* HERO */
+.hero-image{
+  position:relative;
+  height:70vh;
+  overflow:hidden;
+}
+
+.hero-image > img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.hero-image::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.45);
+  z-index:1;
+}
+
+.hero-image .hero-overlay{
+  position:absolute;
+  top:50%;
+  left:0;
+  transform:translateY(-50%);
+  z-index:2;
+}
+
+/* ARTISTS — FIXED, NO OVERLAP */
+.artist-thumb{
+  width:180px;
+  height:180px;
+  object-fit:cover;
+  border-radius:50%;
+  margin:0 auto;
+  display:block;
+}
+
+/* ARTWORK GRID — EQUAL SIZES */
+.card-img-top{
+  height:260px;
+  object-fit:cover;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width:768px){
+
+  .hero-image-section{
+    min-height:85vh;
+  }
+
+  .hero-title{
+    font-size:clamp(24px,8vw,40px);
+  }
+
+  /* ART PAGE */
+  .hero-image{
+    height:55vh;
+  }
+
+  .artist-thumb{
+    width:150px;
+    height:150px;
+  }
+
+  .card-img-top{
+    height:220px;
+  }
+
+  /* SPACES SAFE */
+  section.bg-light .col-md-4 > img{
+    height:200px;
+  }
+}
+
+/* ART PAGE HERO TEXT — STRONGER CONTRAST */
+.hero-image .hero-overlay .lead {
+  font-weight: 500;          /* makes it bolder */
+  color: rgba(255,255,255,0.95); /* higher contrast */
+}
+
+
